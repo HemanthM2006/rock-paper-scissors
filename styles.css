@@ -21,6 +21,15 @@ body {
     width: 7rem;
     margin-right: 0.5rem;
     cursor: pointer;
+    transition: all 0.15s ease-in-out;
+}
+
+.options:hover {
+    transform: scale(1.02);
+}
+
+.options:active {
+    transform: scale(0.95);
 }
 
 .emojis {
@@ -30,6 +39,12 @@ body {
 .you-computer p, #current-result, #result {
     color: white;
     margin-top: 0px;
+}
+
+#you{
+  border-right: 2px solid white;
+  padding-right: 10px;
+  margin-right: 10px;
 }
 
 .you-computer span {
@@ -103,8 +118,6 @@ footer {
 }
 
 
-.options{
-  user-select: none;
-  -webkit-user-select: none;
-  -webkit-tap-highlight-color: transparent;
+.hide {
+    display: none;
 }

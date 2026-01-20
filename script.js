@@ -11,6 +11,9 @@ const emojis = {
 };
 
 function handleLogic(userChoice, computerChoice, result) {
+
+    document.getElementsByClassName("you-computer")[0].classList.remove("hide");
+
     document.getElementById("you").textContent = emojis[userChoice];
 
     document.getElementById("computer").textContent = emojis[computerChoice];
@@ -47,7 +50,7 @@ function getComputerChoice() {
     return computerChoice;
 }
 
-
+document.getElementsByClassName("you-computer")[0].classList.add("hide");
 
 document.getElementById("rock").addEventListener("click", () => {
     winner("rock", getComputerChoice());
@@ -71,4 +74,7 @@ document.getElementById("reset-result").addEventListener("click", () => {
     document.getElementById("result").textContent = "";
     document.getElementById("current-result").textContent =
     `Wins: ${wins}, Losses: ${losses}, Ties: ${ties}`;
+
+    document.getElementsByClassName("you-computer")[0].classList.add("hide");
+
 });
