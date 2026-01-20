@@ -76,3 +76,28 @@ footer {
     font-size: 1.1rem;
     padding: 1rem;
 }
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: nowrap;
+}
+
+@media (max-width: 480px) {
+  .options{
+    width: 4.5rem;
+    height: 4.5rem;
+    margin-right: 0;
+  }
+
+  .emojis{
+    font-size: 32px;
+  }
+
+  .game{
+    padding: 1.5rem;
+    border-radius: 2rem;
+  }
+}
