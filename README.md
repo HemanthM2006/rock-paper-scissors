@@ -78,7 +78,8 @@ cd Rock-Paper-Scissors
 ## 📸 Screenshot
 
 ```html
-<img src="screenshot.png" alt="Rock Paper Scissors Game Screenshot">
+<img width="1897" height="1053" alt="image" src="https://github.com/user-attachments/assets/9b2ef5dd-2c11-4c8c-9767-bb1f7ab1e2a4" />
+<img width="1893" height="885" alt="image" src="https://github.com/user-attachments/assets/880acba5-baee-4efb-83ba-dc62a4226dc3" />
 ```
 
 ---
